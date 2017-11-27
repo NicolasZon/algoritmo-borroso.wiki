@@ -7,3 +7,4 @@ Acá van experimentos
 
 ## Resultados
 Acá van resultados
+![Resultados imágen de 720p](https://github.com/NicolasZon/algoritmo-borroso/blob/master/OMP/graficas%20resultados/720OMP.png)
