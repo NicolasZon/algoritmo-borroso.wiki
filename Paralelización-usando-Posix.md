@@ -6,5 +6,9 @@ La cola se encarga de almacenar los distintos puntos que no se han calculado, co
 Acá van experimentos
 
 ## Resultados
-Acá van resultados
-![Resultados imágen de 720p](https://github.com/NicolasZon/algoritmo-borroso/blob/master/OMP/graficas%20resultados/720OMP.png)
+
+![](https://github.com/NicolasZon/algoritmo-borroso/blob/master/hilos2/graficas%20resultados/posix720.png)
+
+![](https://github.com/NicolasZon/algoritmo-borroso/blob/master/hilos2/graficas%20resultados/posix1080.png)
+
+![](https://github.com/NicolasZon/algoritmo-borroso/blob/master/hilos2/graficas%20resultados/posix4k.png)
