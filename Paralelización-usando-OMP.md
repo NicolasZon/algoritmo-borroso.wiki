@@ -16,6 +16,6 @@ En la siguiente figura se observa una mejora exponencial con respecto al algorit
 ![](https://github.com/NicolasZon/algoritmo-borroso/blob/master/OMP/graficas%20resultados/speedupk3omp.png)
 
 En las tres figuras siguientes se puede ver que el speedup tiende a ser exponencial hasta los 4 hilos, y en adelante la mejora del speedup se mantiene para los demás hilos.
-(https://github.com/NicolasZon/algoritmo-borroso/blob/master/OMP/graficas%20resultados/speedupk7omp.png)
-(https://github.com/NicolasZon/algoritmo-borroso/blob/master/OMP/graficas%20resultados/speedupk11omp.png)
-(https://github.com/NicolasZon/algoritmo-borroso/blob/master/OMP/graficas%20resultados/speedupk15omp.png)
+![](https://github.com/NicolasZon/algoritmo-borroso/blob/master/OMP/graficas%20resultados/speedupk7omp.png)
+![](https://github.com/NicolasZon/algoritmo-borroso/blob/master/OMP/graficas%20resultados/speedupk11omp.png)
+![](https://github.com/NicolasZon/algoritmo-borroso/blob/master/OMP/graficas%20resultados/speedupk15omp.png)
